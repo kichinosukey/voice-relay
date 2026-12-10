@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check shell scripts
+        run: sh -n install.sh get.sh herdr-app/setup-herdr-app.sh
+      - name: Run Python tests
+        run: python3 -m unittest discover -s tests -v
+
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Swift binaries
+        run: ./install.sh --no-login

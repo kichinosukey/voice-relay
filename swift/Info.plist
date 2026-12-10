@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.voice-relay.vr-audio</string>
+	<key>CFBundleName</key>
+	<string>vr-audio</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>voice-relay が声を録音し、端末内で文字にして Claude Code に貼るために使います。</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>voice-relay が録音した声を端末内で文字にするために使います。</string>
+</dict>
+</plist>

@@ -82,7 +82,7 @@ class Fake:
         self.herdr_status = "idle"     # herdr が見ているエージェントの状態
         self.term_pasted = []          # Terminal の道で貼った (窓の id, tty)
         # Herdr.app: 選ばれているペインとターミナル、herdr-core get の応答（ターミナル → dict）
-        # t3 の前面は loglm の bash 400 → claude 401（loglm の script を挟む場合もある）
+        # t3 の前面は端末のラッパーの bash 400 → claude 401（ラッパーが script を挟む場合もある）
         self.herdr_app = {"pane": "p0c88", "terminal": "t3"}
         self.herdr_app_calls = []      # herdr_app_focused に渡った timeout
         self.core = {"t3": {"state": "live", "foreground": {"pid": 400},
